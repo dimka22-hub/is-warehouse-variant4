@@ -88,6 +88,15 @@ class WarehouseApp(QMainWindow):
 
 if __name__ == "__main__":
     app = QApplication(sys.argv)
+    app.setStyleSheet("""
+        QMainWindow, QWidget { background-color: #0f172a; color: #f8fafc; font-family: Segoe UI; font-size: 13px; }
+        QTableWidget { background-color: #1e293b; color: #f1f5f9; gridline-color: #334155; selection-background-color: #2563eb; }
+        QHeaderView::section { background-color: #334155; color: #f8fafc; padding: 6px; font-weight: bold; border: 1px solid #475569; }
+        QPushButton { background-color: #2563eb; color: white; border-radius: 5px; padding: 6px 14px; font-weight: bold; }
+        QPushButton:hover { background-color: #1d4ed8; }
+        QStatusBar { background-color: #1e293b; color: #94a3b8; }
+    """)
     w = WarehouseApp()
     w.show()
     sys.exit(app.exec())
+
